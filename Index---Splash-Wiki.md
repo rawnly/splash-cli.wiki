@@ -1,8 +1,8 @@
 # Index
 1. What is `splash-cli`?
-2. Prerequisites
-3. Installation
-4. Usage
-5. Options
-6. Contributing
-7. TODO list
+2. Installation
+ * Dependecies
+3. Usage
+ * Options
+4. Contributing
+  * The *todo list*
