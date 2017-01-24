@@ -1,0 +1,1 @@
+## [Download Now](https://www.npmjs.org/packages/splash-cli)
