@@ -9,4 +9,4 @@
 3. Contributing
   * The *todo list*
 
-[sp-c]: https://github.com/ranwly/splash-cli
+[sp-c]: https://github.com/rawnly/splash-cli
