@@ -3,7 +3,7 @@
 
 ## Index
 1. [Installation (Beginner)](https://github.com/Rawnly/splash-cli/wiki/Installation-(beginner))
- * Prerequisites (Yarn/Node)
+ * [Prerequisites](https://github.com/Rawnly/splash-cli/wiki/Installation-(beginner)#installation) (Yarn/Node)
 2. Usage
  * Options
 3. Contributing
