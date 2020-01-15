@@ -1,4 +1,4 @@
-# What is [splash-cli][sp-c]?
+# What is [splash-cli][sp-c]?
 [splash-cli][sp-c] is a commandline package for npm, it provides to replace your wallpaper with random [unsplash](https://unsplash.com) photos.
 
 ## Index
